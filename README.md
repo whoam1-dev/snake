@@ -17,8 +17,7 @@ This snake is completly written in assembly and features some extra stuff like s
 - [ ] skins
 - [ ] Windows support
 - [ ] MacOS support
-- [ ] gamemodes
-(- [ ] easter eggs)
+- [ ] different gamemodes
 
 ## Install
 
@@ -27,10 +26,10 @@ Download the snake file and make it executable with `chmod +x snake`.
 
 ### Build
 Clone this repo or download the snake.asm file and build it using nasm:
-´´´
+```bash
 nasm -f elf64 snake.asm -o snake.o
 ld snake.o -o snake
-´´´
+```
 
 ## Notice
 This game works for now **only** on Linux.
